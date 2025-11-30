@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clinic — Responsive Landing</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Clinic<span class="dot">.</span></div>
+
+      <nav class="nav" id="nav">
+        <a href="#hero">Home</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#transformations">Transformations</a>
+        <a href="#why">Why Us</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#locations">Locations</a>
+      </nav>
+
+      <button class="btn primary hidden-desktop" id="bookBtn">Book</button>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- mobile slide nav -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#hero">Home</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#transformations">Transformations</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#locations">Locations</a>
+      <a href="#faq">FAQ</a>
+      <button class="btn primary">Book Appointment</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO with lead form -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Trusted dental care for your smile</h1>
+          <p class="lead">Get expert treatments from experienced dentists — personal care, modern clinics across India.</p>
+
+          <ul class="stats">
+            <li><strong>600+</strong><span>Clinics</span></li>
+            <li><strong>1300+</strong><span>Dentists</span></li>
+            <li><strong>200k+</strong><span>Patients</span></li>
+          </ul>
+
+          <div class="hero-ctas">
+            <button class="btn primary">Book Appointment</button>
+            <a class="btn ghost" href="#treatments">View Treatments</a>
+          </div>
+        </div>
+
+        <aside class="hero-right">
+          <div class="lead-card">
+            <h3>Book a Free Consultation</h3>
+            <form id="leadForm" class="lead-form">
+              <label>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <input type="tel" name="phone" placeholder="Mobile number" required />
+              </label>
+              <label class="captcha">
+                <input type="text" name="captcha" placeholder="Enter 4 chars" required />
+                <span class="captcha-img">A3G8</span>
+              </label>
+              <button class="btn primary" type="submit">Request Callback</button>
+              <p class="muted">We will call within 24 hours. No spam.</p>
+            </form>
+          </div>
+
+          <div class="hero-image" aria-hidden="true">
+            <!-- placeholder SVG -->
+            <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid meet" class="placeholder-img">
+              <rect width="100%" height="100%" rx="12" fill="#e7eeff"></rect>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#6b7280">Doctor Image</text>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TREATMENTS -->
+    <section id="treatments" class="section">
+      <div class="container">
+        <h2 class="section-title">Root Canal & Other Treatments</h2>
+        <p class="section-sub">High-quality procedures with transparent pricing.</p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-media">
+              <svg class="small-img" viewBox="0 0 120 80"><rect width="100%" height="100%" rx="8" fill="#f1f5f9"/></svg>
+            </div>
+            <h3>Root Canal Treatment</h3>
+            <p class="price">Starting ₹2,499</p>
+            <p>Expert endodontist care with painless procedures.</p>
+            <div class="card-actions">
+              <button class="btn primary">Book Now</button>
+              <a href="#" class="more">Learn more</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><svg class="small-img" viewBox="0 0 120 80"><rect width="100%" height="100%" rx="8" fill="#fff7ed"/></svg></div>
+            <h3>Wisdom Tooth</h3>
+            <p class="price">Starting ₹3,499</p>
+            <p>Safe removals done by surgical specialists.</p>
+            <div class="card-actions">
+              <button class="btn primary">Book Now</button>
+              <a href="#" class="more">Learn more</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><svg class="small-img" viewBox="0 0 120 80"><rect width="100%" height="100%" rx="8" fill="#ecfdf5"/></svg></div>
+            <h3>Cosmetic Dentistry</h3>
+            <p class="price">From ₹4,999</p>
+            <p>Smile makeovers, veneers, and whitening.</p>
+            <div class="card-actions">
+              <button class="btn primary">Book Now</button>
+              <a href="#" class="more">Learn more</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSFORMATIONS (slider) -->
+    <section id="transformations" class="section pale">
+      <div class="container">
+        <h2 class="section-title">Patient Transformations</h2>
+        <p class="section-sub">Before and after stories from real patients.</p>
+
+        <div class="slider" id="slider" aria-roledescription="carousel">
+          <button class="slide-btn left" id="prev" aria-label="Previous">‹</button>
+          <div class="slides" id="slides">
+            <figure class="slide">
+              <img src="" alt="Before after 1" class="slide-placeholder" />
+              <figcaption>Patient A — Root Canal</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="" alt="Before after 2" class="slide-placeholder" />
+              <figcaption>Patient B — Whitening</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="" alt="Before after 3" class="slide-placeholder" />
+              <figcaption>Patient C — Implants</figcaption>
+            </figure>
+          </div>
+          <button class="slide-btn right" id="next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US (accordion) -->
+    <section id="why" class="section">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <div class="accordion" id="accordion">
+          <div class="accordion-item">
+            <button class="acc-toggle">Experienced Dentists</button>
+            <div class="acc-panel">Our team has 10+ years of experience in modern dentistry.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="acc-toggle">Modern Clinics</button>
+            <div class="acc-panel">State-of-the-art equipment and sterilization protocols.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="acc-toggle">Transparent Pricing</button>
+            <div class="acc-panel">No hidden costs. Clear, upfront treatment plans.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY & INNOVATION -->
+    <section id="safety" class="section pale">
+      <div class="container">
+        <h2 class="section-title">Safety & Innovation</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Hygiene First</h3>
+            <p>Strict sterilization & disinfection processes.</p>
+          </div>
+          <div class="feature">
+            <h3>Digital Diagnostics</h3>
+            <p>CBCT & digital X-rays for precise diagnosis.</p>
+          </div>
+          <div class="feature">
+            <h3>Minimally Invasive</h3>
+            <p>Comfort-focused techniques & faster recovery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="section-title">What Our Patients Say</h2>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">
+            <p>“Wonderful care and painless treatment. Highly recommended!”</p>
+            <cite>— Priya</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“Very professional team with friendly staff.”</p>
+            <cite>— Arjun</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“Transparent pricing and great results.”</p>
+            <cite>— Neha</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE REVIEWS STRIP -->
+    <section id="reviews" class="reviews-strip">
+      <div class="container reviews-inner">
+        <div class="review-summary">
+          <strong>4.6/5</strong>
+          <p>Average rating from 34,569 Google reviews</p>
+        </div>
+        <div class="review-links">
+          <a class="btn ghost" href="#">Read on Google</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATIONS -->
+    <section id="locations" class="section pale">
+      <div class="container">
+        <h2 class="section-title">Find a Clinic Near You</h2>
+        <div class="locations-grid">
+          <div class="location-card">
+            <h4>Hyderabad</h4>
+            <p>45 clinics</p>
+          </div>
+          <div class="location-card">
+            <h4>Bengaluru</h4>
+            <p>52 clinics</p>
+          </div>
+          <div class="location-card">
+            <h4>Delhi</h4>
+            <p>38 clinics</p>
+          </div>
+          <div class="location-card">
+            <h4>Mumbai</h4>
+            <p>24 clinics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <details>
+            <summary>How do I book an appointment?</summary>
+            <p>Use the Book button at the top or submit the consultation form.</p>
+          </details>
+          <details>
+            <summary>Do you accept insurance?</summary>
+            <p>We accept most major plans; check with the clinic during booking.</p>
+          </details>
+          <details>
+            <summary>What are the clinic hours?</summary>
+            <p>Most clinics operate 9am–8pm; timings vary by location.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Clinic</h4>
+        <p>Committed to modern dental care nationwide.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>support@clinic.example<br/>+91 90000 00000</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <nav>
+          <a href="#treatments">Treatments</a><br/>
+          <a href="#locations">Locations</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container copyright">
+      <small>© 2025 Clinic. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" title="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
